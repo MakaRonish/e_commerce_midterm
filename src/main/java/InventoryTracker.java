@@ -11,5 +11,8 @@ public class InventoryTracker {
     public void checkStockLevel() {
     System.out.println("Checking stock...");
 }
+    public void alertLowStock() {
+    System.out.println("Alert: Stock is low!");
+}
     
 }
